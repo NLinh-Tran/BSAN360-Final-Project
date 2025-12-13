@@ -1,9 +1,9 @@
-## Overview
+# **Overview**
 This project examines whether firm-level news sentiment and attention predict next-day stock returns or volatility for S&P 500 companies, and whether these effects differ across GICS sectors. The analysis focuses on short-horizon market reactions using returns, realized volatility, and news-based sentiment signals.
 
-## Research Questions
+# **Research Questions**
 
-### 1) Do news sentiment and attention predict next-day returns or volatility?
+### **1) Do news sentiment and attention predict next-day returns or volatility?**
 
 **Approach**
 - Correlation analysis between news/sentiment signals and next-day returns/volatility  
@@ -19,7 +19,8 @@ This project examines whether firm-level news sentiment and attention predict ne
   - Higher abnormal news intensity is associated with higher next-day volatility
   - The effect is statistically significant but economically small
 
-### 2) Do news and sentiment effects differ across GICS sectors?
+
+### **2) Do news and sentiment effects differ across GICS sectors?**
 
 **Approach**
 - Sector-level next-day return/volatility distributions
@@ -33,7 +34,7 @@ This project examines whether firm-level news sentiment and attention predict ne
 - **News attention explains only a small fraction of total volatility**
   - Firm news acts as an incremental rather than dominant volatility driver
 
-## Takeaways
+# **Takeaways**
 - Firm-level news sentiment does not generate return predictability
 - News volume contains information about next-day volatility, though the economic impact is modest
 - Sector characteristics shape how strongly stocks respond to firm-specific information
